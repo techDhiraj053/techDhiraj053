@@ -25,33 +25,33 @@ I'm a **Full Stack Developer** specializing in **React, Node.js, Express.js, Mon
 
 A full-stack Airbnb-inspired property listing and booking platform with user authentication, image uploads, interactive maps, and review/rating functionality.
 
-**Tech Stack:** Node.js, Express.js, MongoDB, EJS, Passport.js, Cloudinary, Mapbox
-**Live Demo:** https://wanderlust-5fdm.onrender.com/listings
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS, Passport.js, Cloudinary, Mapbox<br>
+**Live Demo:** https://wanderlust-5fdm.onrender.com/listings<br>
 **GitHub:** https://github.com/techDhiraj053/wanderlust
 
 ### 🎬 CineVerse
 
 A modern movie and TV discovery platform powered by the TMDB API, featuring real-time search, detailed content pages, and a responsive user interface.
 
-**Tech Stack:** React, Redux Toolkit, Tailwind CSS, Axios
-**Live Demo:** https://cine-verse-alpha-blush.vercel.app/
+**Tech Stack:** React, Redux Toolkit, Tailwind CSS, Axios<br>
+**Live Demo:** https://cine-verse-alpha-blush.vercel.app/<br>
 **GitHub:** https://github.com/techDhiraj053/CineVerse
 
 ### 🎨 Studio D
 
 A motion-driven agency website showcasing smooth animations, interactive UI, and modern web design.
 
-**Tech Stack:** React, GSAP, Framer Motion
-**Live Demo:** https://studio-d-xi.vercel.app/
+**Tech Stack:** React, GSAP, Framer Motion<br>
+**Live Demo:** https://studio-d-xi.vercel.app/<br>
 **GitHub:** https://github.com/techDhiraj053/studio-d
 
 ---
 
 ## ⚡ Tech Stack
 
-**Frontend:** React, Redux Toolkit, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS
-**Backend:** Node.js, Express.js, Passport.js
-**Database:** MongoDB, SQL
+**Frontend:** React, Redux Toolkit, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS<br>
+**Backend:** Node.js, Express.js, Passport.js<br>
+**Database:** MongoDB, SQL<br>
 **Tools:** Git, GitHub, VS Code, Axios, Vite, Cloudinary, Mapbox
 
 ---
@@ -97,5 +97,5 @@ A motion-driven agency website showcasing smooth animations, interactive UI, and
 
 ## 📫 Connect with Me
 
-**LinkedIn:** https://www.linkedin.com/in/dhirajkr/
+**LinkedIn:** https://www.linkedin.com/in/dhirajkr/<br>
 **Email:** techdhirajsingh@gmail.com
