@@ -45,6 +45,12 @@ A motion-driven agency website showcasing smooth animations, interactive UI, and
 **Live Demo:** https://studio-d-xi.vercel.app/<br>
 **GitHub:** https://github.com/techDhiraj053/studio-d
 
+### 🎙️ Sagekistories — Episode 1: The Man Who Faked His Own Death
+
+A Hindi 2D animated mystery story series. Episode 1 (102 seconds) launched 8 Dec 2026 on Instagram, Facebook and YouTube — AI-generated visuals (Google Flow / Veo), Hindi voiceover, edited with ffmpeg.
+
+**Watch:** https://www.instagram.com/sagekistories/
+
 ---
 
 ## ⚡ Tech Stack
