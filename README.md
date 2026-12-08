@@ -14,7 +14,7 @@ I'm a **Full Stack Developer** specializing in **React, Node.js, Express.js, Mon
 
 - 🎓 **MCA (2025)** — Lovely Professional University
 - 💼 **Freelance Web Developer** — I build websites and dashboards for clients, from requirement gathering to deployment and maintenance
-- 🌱 Currently sharpening **DSA (Java)** through a daily 100 Days of Code practice and levelling up my full-stack skills
+- 🌱 Currently learning **Generative AI & RAG** (Sheryians Cohort 3.0) and sharpening **DSA** daily, working towards Applied AI Engineer roles
 - 🎯 **Open to Full Stack / Frontend Developer roles** — fresher opportunities, remote or hybrid
 
 ---
@@ -44,12 +44,6 @@ A motion-driven agency website showcasing smooth animations, interactive UI, and
 **Tech Stack:** React, GSAP, Framer Motion<br>
 **Live Demo:** https://studio-d-xi.vercel.app/<br>
 **GitHub:** https://github.com/techDhiraj053/studio-d
-
-### 🎙️ Sagekistories — Episode 1: The Man Who Faked His Own Death
-
-A Hindi 2D animated mystery story series. Episode 1 (102 seconds) launched 8 Dec 2026 on Instagram, Facebook and YouTube — AI-generated visuals (Google Flow / Veo), Hindi voiceover, edited with ffmpeg.
-
-**Watch:** https://www.instagram.com/sagekistories/
 
 ---
 
